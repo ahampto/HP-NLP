@@ -6,7 +6,12 @@
 
 
 ##  [Live Deployment: Interactive Dashboard](https://ahampto-hp-nlp-app-jfffdf.streamlit.app/)
-![Harry Potter Personality Analytics Dashboard](hp_dashboard.png)
+<p align="center">
+ 
+  <img src="hp_galaxy2_2.png" alt="Personality Galaxy: characters in 3D PCA space, colored by cluster" height="380">
+  <img src="hp_dashboard_2.png" alt="Character profile: Big Five radar chart" height="380">
+</p>
+
 ##  Project Overview
 This repository contains an end-to-end data science project that extracts, analyzes, and visualizes **personality trait distributions** within the Harry Potter movie universe.
 
